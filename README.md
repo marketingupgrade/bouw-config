@@ -31,6 +31,20 @@ All brand colors and fonts live as tokens in `src/app/globals.css` (`@theme`
 block). Edit those values to match a brand identity — every component reads
 from them.
 
+## Lamp product page (`/lamp`)
+
+A product page for a floor lamp where shoppers upload a photo of their room,
+drag a real-scale 3D lamp into place, switch to night, dim it and change the
+light colour, and see the light fall on walls and floor.
+
+- `src/lib/lamp/product.ts` – product name, finishes, prices, specs (swap for the real product).
+- `src/lib/lamp/studio.ts` – compositing engine: relights the photo on a 2D canvas and renders
+  the lamp with three.js on top. The lamp is anchored to a floor pixel and placed in perspective
+  from an eye-level (horizon) setting, so it shrinks as you drag it back.
+- `src/lib/lamp/photo.ts` – photo upload (FileReader / createImageBitmap, as in `MockupPanel`).
+- "Maak fotorealistisch" posts the composite to `/api/mockup` with `mode: "refine"`
+  (needs `GEMINI_API_KEY`, like the other AI mockups).
+
 ## Pricing & domain
 
 - `src/lib/config.ts` – options, prices, dimension bounds, default config.

@@ -17,6 +17,11 @@
   --color-sage: #b1c4b4;
   --color-sage-soft: #cdd9cd;
 
+  /* lamp product page (/lamp) */
+  --color-brass: #9a5f0e;
+  --color-brass-soft: #f6e9d4;
+  --color-night: #101217;
+
   --font-sans: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
 }
 
